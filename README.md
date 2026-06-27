@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Task Scheduler
 
 ## Introduction
@@ -43,3 +44,7 @@ The application allows users to manage tasks with priorities and deadlines.
 
 ## Conclusion
 This project demonstrates Java GUI development, data structures, and file handling concepts.
+=======
+# SmartTaskScheduler
+A Smart Task Scheduler application built using Java and Swing. It allows users to add, update, search, remove, and complete tasks based on priority using PriorityQueue. Tasks are saved in a file for persistence.
+>>>>>>> 4d5b8f7b152a01fec10f6b12aa916011a43f2b02
